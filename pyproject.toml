@@ -1,0 +1,18 @@
+[project]
+name = "qrs-on-space"
+version = "0.1.0"
+description = "INR Training Comparison: Uniform vs Quasi-Random (Sobol) Sampling on CIFAR-10"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "jax[cuda12]>=0.4.35",
+    "jaxlib>=0.4.35",
+    "equinox>=0.11.9",
+    "optax>=0.2.4",
+    "jaxtyping>=0.2.36",
+    "numpy>=2.0.0",
+    "scipy>=1.14.0",
+    "matplotlib>=3.9.0",
+    "torchvision>=0.20.0",
+    "tqdm>=4.67.0",
+]
